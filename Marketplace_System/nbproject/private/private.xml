@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/productDetail.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/src/java/com/marketplace/UpdateCartServlet.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/updateCartItem.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/src/java/com/marketplace/RemoveFromCartServlet.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/processOrder.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/deleteProduct.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/src/java/LoginServlet.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/src/java/com/marketplace/AddToCartServlet.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/src/java/com/marketplace/UpdatePaymentInfoServlet.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/login.html</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/signup.html</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/editProduct.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/addToCart.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/src/java/com/marketplace/UpdateProductServlet.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/src/java/com/marketplace/DeleteProductServlet.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/sellerPaymentDetail.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/generateReceipt.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/sellerDashboard.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/viewCart.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/src/java/com/marketplace/ProcessPaymentServlet.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/src/java/SignupServlet.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/checkNewPayments.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/chooseRole.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/buyerDashboard.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/sellerQR.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/src/java/com/marketplace/GetQrServlet.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/deleteCartItem.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/buyerOrders.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/src/java/com/marketplace/ItemImageServlet.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/addProduct.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/src/java/util/DBConnection.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/home.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/index.html</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/web/checkout.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/Marketplace_System/src/java/com/marketplace/AddProductServlet.java</file>
+        </group>
+    </open-files>
+</project-private>
